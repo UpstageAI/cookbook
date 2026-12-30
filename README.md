@@ -31,7 +31,6 @@ Let us know if you need any other guidelines or have additional criteria to incl
 
 Disclaimer: The views and opinions expressed in community and partner examples do not reflect those of Upstage.
 
-
 ### API List
 
 | API | Description | Example usage |
