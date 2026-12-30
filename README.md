@@ -1,4 +1,3 @@
-
 # Upstage Cookbook
 
 This cookbook aims to highlight innovative use cases and outputs created by leveraging Upstage Solar and Document AI’s capabilities. We aim to inspire others by showcasing the versatility and excellence of Upstage features across various domains. The Upstage cookbook is open to the community. If you have an interesting idea for using APIs, spot a typo, or want to add or improve a guide, feel free to contribute!
@@ -7,9 +6,7 @@ This cookbook aims to highlight innovative use cases and outputs created by leve
 
 Get an API key from Upstage console to try examples in the cookbook. Set the environment variable `UPSTAGE_API_KEY` with your key, or create an `.env` file with the key.
 
-
 ### Submission Guidelines
-
 
 **Content:**
 
@@ -34,7 +31,6 @@ Let us know if you need any other guidelines or have additional criteria to incl
 
 Disclaimer: The views and opinions expressed in community and partner examples do not reflect those of Upstage.
 
-
 ### API List
 
 | API | Description | Example usage |
@@ -44,10 +40,8 @@ Disclaimer: The views and opinions expressed in community and partner examples d
 | Document OCR | Extract all text from any document. | [Link](https://console.upstage.ai/docs/capabilities/document-digitization/document-ocr) | 
 | Information Extraction | Extract key information from target documents. | [Link](https://console.upstage.ai/docs/capabilities/information-extraction) | 
 | Embedding | Embed strings to vectors. | [Link](https://console.upstage.ai/docs/capabilities/embeddings) |
-| Groundedness Check | Verify groundedness of assistant's response. | [Link](https://console.upstage.ai/docs/capabilities/groundedness-checking) |
 
 For more information, visit https://console.upstage.ai
-
 
 ## Cookbook List
 
