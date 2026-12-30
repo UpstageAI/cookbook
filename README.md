@@ -92,3 +92,4 @@ Projects contributed by the community. See [Submission Guidelines](#submission-g
 | [Crypto Trading AI Agent](community/agi-agent-application/cryptocurrency-trading-ai-agent-agishark) | Autonomous cryptocurrency trading agent with market analysis and RAG-based strategy. |
 | [RADRAG](community/agi-agent-application/radrag) | Radiology report standardization system mapping free-text to SNOMED CT concepts. |
 | [UpDocs (Bremen)](community/document-based-application/Bremen) | AI-powered document writing feedback assistant. |
+| [upstageai](community/upstageai) | Unofficial Python SDK for Upstage AI APIs, providing unified synchronous and asynchronous interfaces for chat, embeddings, and document processing. |
